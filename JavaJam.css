@@ -1,0 +1,163 @@
+/* Chapter 6 JavaJam Cassie Lucero */
+
+/* Box-Sizing for all elements*/
+* {
+	Box-Sizing: border-box;
+}
+
+/* Styles for the Body */
+body {
+		background-image: url(fadedroad50.jpg); /* Set background image */
+		background-repeat: no-repeat; /* Prevent background image from repeating */
+		background-attachment: fixed; /*Fix the background position */
+		background-size: cover; /* Cover the entire element with the background image*/
+		background-color: #FCEBB6; /* Set background color */
+		color: #221811; /* Set text color */
+		font-family: Tahoma, Arial, sans-serif; /* Define font family */
+}
+
+/* Styles for the wrapper */
+#wrapper {
+		background-color: #231814; /* Set background color */
+		margin-left: auto;  /* Center the element horizontally */
+		margin-right: auto; /* Center the element horizontally */
+		width: 80%; /* Set width of the wrapper to 80% of the view area...fixed */
+		min-width: 900px; /* Set minimum width to 900 pixels of the parent container */
+		max-width: 1280 px; /* Set maximum width to 1280 pixels of the parent container*/
+		box-shadow: 6px 6px 6px #333; /* set drop shadow effect on the wrapper*/
+		padding: 0;
+		}
+
+/* Styles for the header */
+header {
+		padding-top: 5px; /* Set padding to top to 5 pixels */
+		padding-bottom: 5px; /* Set padding to bottom to 5 pixels */
+		color: #231814; /* Set text color */
+		background-color: #D2B48C; /* Set background color */
+		background-image: url(coffeelogo.jpg); /*sets the coffeelogo image in the header*/
+		background-repeat: no-repeat; /* no repeat on the logo */
+		padding-left: 240px; /* sets left padding to 240 pixels */
+}
+header a {text-decoration: none; }
+header a:link {color: #231814; }
+header a:visited {color: #231814 }
+header a:hover {color: #FEF6C2 }
+/*styles for the headers */
+main h2, h3, h4, p, div, ul, dl {
+	padding-left: 3em; /* set left padding of 3em for the h2, h3, h4, p, div, ul, and dl elements*/
+	padding-right: 2em; /* set right padding of 2em for the h2, h3, h4, p, div, ul, and dl elements*/
+}
+/* Styles for Headings */
+h1 { font-size: 3em; /* Set font size for h1 */}
+h2 { color: #8C3826; /* Set text color */ }
+h3, dt { color: #8C3826; }
+h4 {
+	background-color: #D2B48C; /* Set background color for h4 */ 
+	font-size: 1.2em; /* Set font size to 1.2em */
+	padding-left: .5em; /* Set left side padding to .5em */
+	padding-bottom: 0; /* Set bottom padding to 0*/
+	text-transform: uppercase; /* capitalize the text */
+	border-bottom: 1px solid #221811; /* set bottom border */
+	clear: left; /*clear left float*/
+}
+	
+/* Set navigation bar style */ 
+nav {
+	font-size: 1.5em; /* Set nav font size to 1.5em */
+	padding-top: 5px; /* Set nav padding to 5 pixels on top */
+	padding-bottom: 5px; /* Set nav padding to 5 pixels on bottom */
+	text-align: center; /* Align navigation bar to the center */
+	font-weight: bold; /* Set font weight to bold */
+	float: left; /* float nav on left*/
+	width: 200px; /* sets the nav to 200 pixels in width */
+}
+nav a {
+	text-decoration: none; /* remove underline from links */
+}
+/*pseudo class for nav links*/
+nav a:link {
+	color: #FEF6C2;
+}
+
+nav a:visited {
+	color: #D2B48C;
+}
+
+nav a:hover {
+	color: #CC9933;
+}
+
+nav ul {
+	list-style-type: none; /*takes away list markers*/
+	padding-left: 0; /*sets left padding to 0*/
+}
+
+/* Styles for the footer */
+footer {
+	padding: 1em; /*Sets 1em of padding to all sides*/
+	border-top: 2px solid #8C3826; /* Creates a top border for the footer */
+	background-color: #D2B48C; /* Set background color */
+	font-size: 0.60em; /* Set text size */
+	font-style: italic; /* Set text to be italic */
+	text-align: center; /* Align text to the center */
+}
+
+/* Styles for Main Content */
+main {
+	padding-left: 0; /* padding of 0 around the left */
+	padding-bottom: 2em; /* padding of 2 em around the bottom */
+	padding-right: 0; /* padding of 0 around the right*/
+	display: block; /* internet explorer issue */
+	margin-left: 200px; /* set left margin to 200 pixels */
+	padding-top: 0; /*Zero out the top padding */
+	background-color: #FEF6C2; /* add color FEF6C2 to the background*/
+	overflow: auto; /*add overflow */
+}
+
+/* Styles for details */ 
+.details {
+	padding-left: 20%; /* 20% padding to left */ 
+	padding-right: 20%; /* 20% padding to right */
+	overflow: auto; /* clear a float */
+}
+
+/* class for floating images */
+.floatleft {
+	float: left;
+	padding-right: 2em;
+	padding-bottom: 2em;
+}
+
+/* class for one third */
+.onethird {
+	float: left;
+	width: 33%;
+}
+
+/* Styles for images */
+img {
+	padding-left: 10px; /* set 10pixels padding to left */
+	padding-right: 10px; /* set 10pixels padding to right */
+}
+
+/* Styles for Home Hero */
+#homehero {
+	background-image: url(hero.jpg); /* Set the background image for the hero div*/
+	height: 300px; /* Set height for the hero image */
+	background-size: 100% 100%; /* set the background image to cover the width of the box the wrapper creates */
+	background-repeat: no-repeat; /* sets the background image to not repeat */
+}
+
+#heromugs {
+	background-image: url(heromugs.jpg); /* Set the background image for the hero div*/
+	height: 300px; /* Set height for the hero image */
+	background-size: 100% 100%; /* set the background image to cover the width of the box the wrapper creates */
+	background-repeat: no-repeat; /* sets the background image to not repeat */
+}
+
+#heroguitar {
+	background-image: url(heroguitar.jpg); /* Set the background image for the hero div*/
+	height: 300px; /* Set height for the hero image */
+	background-size: 100% 100%; /* set the background image to cover the width of the box the wrapper creates */
+	background-repeat: no-repeat; /* sets the background image to not repeat */
+}
